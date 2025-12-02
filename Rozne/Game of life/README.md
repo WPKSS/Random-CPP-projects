@@ -1,0 +1,1 @@
+Very simple game of life.

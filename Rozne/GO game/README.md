@@ -1,0 +1,1 @@
+Graphical game of GO in console.
